@@ -797,23 +797,23 @@ const ATHLETE = {
  "chain": [
   [
    1600,
-   3335,
-   3720
+   3552,
+   4232
   ],
   [
    1440,
-   3000,
-   3345
+   3197,
+   3809
   ],
   [
    1350,
-   2815,
-   3140
+   2997,
+   3571
   ],
   [
    1290,
-   2690,
-   3000
+   2864,
+   3412
   ]
  ],
  "tt_markers": {
@@ -845,12 +845,12 @@ const ATHLETE = {
  "predictor": {
   "target_secs": 3479,
   "needs_label": "Goal",
-  "needs_text": "sub-58, set 6 Dec after Daybreak (1:03:25) · third male: 50:23 (2026), 59:40 (2025), 56:09 (2024)",
+  "needs_text": "sub-58, your call 6 Dec after Daybreak (1:03:25) · chain rebuilt 8 Dec off that race · third male: 50:23 (2026), 59:40 (2025), 56:09 (2024)",
   "inside_text": "Predicted inside sub-58. Execute.",
   "gap_prefix": "Gap to sub-58: ",
   "gap_suffix": ". The chain: 5km → flat 10km → terrain and darkness. Move the 5km, everything follows.",
-  "terrain_adj": 1.024,
-  "terrain_note": "The range IS the terrain penalty, and which end you land on is the part you train. Fast end +11.5%, slow end +14.2%. The slow end is measured off your own 31 Jan 2026 race, run with no trail preparation, no night practice and no descending work. The fast end is what the same climb costs a runner who has done the graveyard reps, the descent cadence work and the night block. Gravity does not care how trained you are, so the climb itself barely moves. Everything between the two ends is descending, footing and the dark, and all three are skills. Beerwah@Daybreak on 6 Dec measures where you actually sit."
+  "terrain_adj": 1.0231,
+  "terrain_note": "REBUILT 8 Dec 2026 off your Daybreak result, the first real race on the measured course since the model was built. Two things were wrong. First, the 5km to flat 10km step used a textbook factor of 2.084, while your own 2024 bests (5km 22:29 on 4 Jun, 10km 49:55 on 13 Jun, nine days apart) give 2.220. The old chain was handing you a flat 10km about three minutes faster than you own. Second, the terrain penalty read +11.5% to +14.2%, and the real cost on 6 Dec was +21.9% on top of your flat 10km. The chain now reads +19.1% at the fast end and +21.9% at the slow end. The slow end is exactly what the course cost you on 6 Dec, in 26C with a dew point of 22, with the front half run too hard. The fast end is that same day with the back half you already ran at Night in January 2026, 27:41 instead of 29:05. Gravity and footing are the floor. Execution and a cooler night are the part you control. One race is one data point and both ends of it were measured in heat, so a cool 30 Jan beats the chain."
  },
  "easy": {
   "pace_spk": 395,
